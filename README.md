@@ -2,21 +2,22 @@
 
 This is a partial list, not the 1,000 requested. It is built only from public sources and grows over time. Nothing here has been contacted.
 
-## Current checkpoint (computed from the CSV files): 657 rows, 457 with a status of VERIFIED, 200 candidates
+## Current checkpoint (computed from the CSV files): 680 rows, 480 with a status of VERIFIED, 200 candidates
 
 | qualification_status | Rows | With phone |
 |---|---|---|
-| Person-level: name, email (and title where printed) in one block on a current firm page | 250 | 209 |
+| Person-level: name, email (and title where printed) in one block on a current firm page | 273 | 228 |
 | Name-screened: same first and last name appears on the firm's page, not bound to the email | 50 | 13 |
 | Firm-only: firm is a developer, GC, broker, carrier or reinsurer by printed type, person's role unchecked (mostly 2019-2025 RFP lists) | 157 | 46 |
 | Candidates: not counted (held for review, adjacent trades, name present only) | 200 | 28 |
 
-The 457 is a mix of evidence levels, not 457 checked people. The checked-person count is 250.
+The 480 is a mix of evidence levels, not 480 checked people. The checked-person count is 273.
 
 | File | Rows |
 |---|---|
-| nyc_developers_gcs.csv | 319 |
-| nyc_insurance_brokers_carriers_reinsurers.csv | 138 |
+| nyc_developers_gcs.csv | 200 |
+| nyc_developers_gcs_part2.csv (same schema, continuation of the developers/GCs list) | 134 |
+| nyc_insurance_brokers_carriers_reinsurers.csv | 146 |
 | nyc_candidates_unverified.csv | 200 |
 
 ## How to read the rows
@@ -29,5 +30,5 @@ The 457 is a mix of evidence levels, not 457 checked people. The checked-person 
 
 ## Known gaps
 
-- Target is 1,000. Checked-person count is 250.
+- Target is 1,000. Checked-person count is 273.
 - Insurance carriers and reinsurers are thin.
