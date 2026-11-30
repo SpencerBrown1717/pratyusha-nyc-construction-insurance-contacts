@@ -1,31 +1,22 @@
-# NYC-area construction insurance contacts (work in progress)
+# NYC construction-insurance contact list (work in progress)
 
-This is a partial list, not the 1,000 requested. It is built only from public sources and grows over time. Nothing here has been contacted.
+Target: 1,000 NYC-area contacts for a construction-insurance firm (GCs, developers and development partners, brokers, carriers, reinsurers). **This is not at 1,000 and is not finished.**
 
-## Current checkpoint: 605 contacts, 231 with a phone number (38%)
+## Honest status
+- VERIFIED: 266 contacts, 197 with a phone number (74%). 116 + 82 have a printed title or role (person-level). 68 are firm-level: the firm and its NYC-area address are printed, but the person's role is not.
+- CANDIDATES: 339 more rows are in the files but are NOT counted. For these, the firm's profession is only inferred from its name (for example "Development" or "Construction" in the name), not from a printed firm type or a firm site. Fit and whether the person is still at the firm are unchecked. Most have no phone.
+- Not yet reviewed for current employment: any row. Sources are public documents and company pages as dated in source_url.
 
-| File | Rows | With phone |
-|---|---|---|
-| nyc_developers_gcs.csv (developers, developer partners, GCs / construction managers) | 388 | 141 |
-| nyc_developers_gcs_more.csv (second batch of developers/GCs/nonprofit housing developers from five more HPD RFP lists) | 62 | 0 |
-| nyc_nonprofit_developers.csv (nonprofit housing developers that took part in NYC public development RFPs) | 58 | 0 |
-| nyc_insurance_brokers_carriers_reinsurers.csv (surety and construction brokers, carriers, reinsurers) | 97 | 90 |
-| conference_only_candidates.csv (not counted: adjacent trades, conference-only, and rows held for review) | 41 | n/a |
+## Files
+- qualification_status column (in every file): VERIFIED - person-level, VERIFIED - firm-level, or CANDIDATE - fit unverified.
+- nyc_developers_gcs.csv: developers and GCs (388 rows: 169 verified, 219 candidates)
+- nyc_developers_gcs_more.csv: 62 candidates from five more NYC HPD RFP contact lists
+- nyc_nonprofit_developers.csv: 58 candidates (nonprofit housing groups; actual development activity not yet checked)
+- nyc_insurance_brokers_carriers_reinsurers.csv: 97 verified
+- conference_only_candidates.csv: uncounted
+- pratyusha_nyc_contacts_PARTIAL.csv: superseded, ignore.
 
-pratyusha_nyc_contacts_PARTIAL.csv is an older combined checkpoint and is superseded by the files above.
-
-## How to read the rows
-
-- Every email shown was printed next to that person's name in the cited source. Nothing was guessed.
-- verification_level = person-level: a title or role was printed on the source. firm-level: the firm is a developer, builder or similar by its printed type or name, but the person's role was not printed. 407 rows are firm-level, mostly the developers and GCs who appear on NYC public development RFP contact lists. These people may not be the right decision maker.
-- Phone numbers that say "firm main line" are the company switchboard, not the person's direct line. Other phones are as printed on the source.
-- Locality: a printed NY, Long Island, Westchester or northern NJ office, an NYC branch or NY Metro region heading on the source, or participation in an NYC public development RFP.
-- email_draft_unsent is empty on purpose. No outreach drafts have been written yet.
-- Source dates vary (2023 to 2026). People change firms, so check before use.
-
-## Known gaps
-
-- Target is 1,000. Current count is 605.
-- Phones: 231 of 605. A few firm main lines are out of area (for example Philadelphia).
-- Carriers and reinsurers are thin (36 and 9).
-- Some NJ broker rows are from the NASBP surety producer locator, with the listing URL in source_url.
+## Notes
+- Phones are as printed. Firm main lines are marked "not personal".
+- Email drafts are intentionally empty. No outreach has been sent.
+- Locality: printed NYC-area (NYC, Long Island, Westchester, NJ metro) office, or an NY Metro region/market remit on the source.
