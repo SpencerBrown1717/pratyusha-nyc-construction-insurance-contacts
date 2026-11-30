@@ -2,19 +2,18 @@
 
 Target: 1,000 NYC-area contacts for a construction-insurance firm (GCs, developers and development partners, brokers, carriers, reinsurers). **This is not at 1,000 and is not finished.**
 
-## Status (computed from the CSVs)
-- VERIFIED: 407 contacts, 221 with a phone number (54%).
-  - 200 are person-level: a title or role is printed on the source.
-  - 207 are firm-level: the firm's type and its NYC-area presence are confirmed (printed on the source, or on the firm's own website, quoted in firm_site_evidence), but the person's own role and current employment are not checked.
-- CANDIDATES: 200 more, NOT counted (nyc_candidates_unverified.csv). The firm's profession is only inferred from its name, or its website was not reachable or did not confirm development/construction work. 28 have a phone.
-- Dates: many contacts come from NYC agency RFP contact lists dated 2019-2025. People may have changed firms. No row has had current employment checked unless its title and source are recent company pages.
+## Status (computed from the CSVs, 2026-11-29)
+- VERIFIED: 422 contacts, 223 with a phone number (53%). These are mixed-evidence, see the qualification_status column:
+  - 208 person-level: the person's title or role is printed on the source (an RFP list, an official carrier sheet or a current firm team page).
+  - 57 firm-level, person listed on the firm's current website (fetched 2026-11-29, page in firm_site_evidence). Role not printed.
+  - 157 firm-level only: the firm's type and NYC-area presence are confirmed (printed on the source, or on the firm's website), but this person's role and current employment are NOT checked. Many came from 2019-2025 NYC agency RFP contact lists.
+- CANDIDATES: 186 more, NOT counted (nyc_candidates_unverified.csv). The firm's profession is only inferred from its name, or the person was not found on the firm's website. 27 have a phone.
 
 ## Files
-- nyc_developers_gcs.csv: 308 verified developers, GCs and nonprofit housing developers
-- nyc_insurance_brokers_carriers_reinsurers.csv: 99 verified brokers, carriers, reinsurers
-- nyc_candidates_unverified.csv: 200 uncounted candidates
+- nyc_developers_gcs.csv: verified developers, GCs and nonprofit housing developers
+- nyc_insurance_brokers_carriers_reinsurers.csv: verified brokers, carriers, reinsurers
+- nyc_candidates_unverified.csv: uncounted candidates
 - conference_only_candidates.csv: uncounted
-- qualification_status column in every file says VERIFIED person-level, VERIFIED firm-level, or CANDIDATE.
 - pratyusha_nyc_contacts_PARTIAL.csv: superseded, ignore.
 
 ## Notes
