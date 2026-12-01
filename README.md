@@ -1,35 +1,17 @@
-# NYC-area construction insurance contacts (work in progress)
+# Pratyusha NYC + key-metro construction / insurance contacts
 
-This is a partial list, not the 1,000 requested. It is built only from public sources and grows over time. Nothing here has been contacted.
+Dec 1, 2026 build. 792 contacts in `pratyusha_crm_2026-12-01_final_part01..25.csv` (about 32 rows each). These files supersede every other CSV dated 2026-12-01 (v1-v4 parts) and the older nyc_* files.
 
-## Current checkpoint (computed from the CSV files): 803 rows, 577 with a status of VERIFIED, 226 candidates
+## Verification tiers (column `verification_tier`)
+{'VERIFIED - individual email printed by NJ state directory beside contact name': 107, 'VERIFIED - individual email printed on firm page beside name (upgraded from inferred)': 192, 'INFERRED - unverified': 493}
+- VERIFIED: email is printed on a public page (NJ certified-business directory or a firm team page) and the local part matches the person's name.
+- INFERRED: email built from the pattern of a confirmed colleague at the same firm. Untested. `email_basis` states the pattern and source colleague. Do not treat as confirmed.
 
-| qualification_status | Rows | With phone |
-|---|---|---|
-| Person-level: name, email (and title where printed) in one block on a current firm page | 372 | 343 |
-| Name-screened: same first and last name appears on the firm's page, not bound to the email | 49 | 12 |
-| Firm-only: firm is a developer, GC, broker, carrier or reinsurer by printed type, person's role unchecked (mostly 2019-2025 RFP lists) | 156 | 46 |
-| Candidates: not counted (held for review, adjacent trades, name present only) | 226 | 47 |
+## Priority (column `priority`)
+{'normal': 508, 'low - printed office phone outside target metro': 10, 'low - firm cap (more than 10 rows from this firm)': 274}
+Rows beyond about 10 per firm, or with a printed office phone outside the target metros, are marked low priority and kept.
 
-The 577 is a mix of evidence levels, not 577 checked people. The checked-person count is 372.
+## Other columns
+person_id, names, title, organization, email, phone (published only), linkedin_url (search-matched only; blank otherwise), linkedin_status, segment, city, state, source_url, source_note, blurb, call_script, date_added.
 
-| File | Rows |
-|---|---|
-| nyc_developers_gcs.csv | 192 |
-| nyc_developers_gcs_part2.csv (same schema, continuation of the developers/GCs list) | 215 |
-| nyc_insurance_brokers_carriers_reinsurers.csv | 170 |
-| nyc_candidates_unverified.csv | 226 |
-
-## How to read the rows
-
-- Every email shown was printed next to that person's name in the cited source. Nothing was guessed.
-- See the qualification_status column for each row's evidence. Phones marked "firm main line" are switchboards, not direct lines.
-- Some person-level rows have no title printed (for example the TransRe casualty facultative contact list). The name, email and relevant team context are on the page.
-- RFP-derived people (2019-2025) are not confirmed current. People change firms, so check before use.
-- On 2026-11-29 every person-level row was re-checked against its cited pages. Rows whose email could not be reproduced were moved to candidates (not counted), and phones that could not be reproduced were removed.
-- email_draft_unsent is empty on purpose. No outreach drafts have been written.
-
-## Known gaps
-
-- Target is 1,000. Checked-person count is 372.
-- Insurance carriers and reinsurers are thin.
+No outreach has been sent. Free-mail and role mailboxes are excluded.
