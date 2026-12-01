@@ -1,17 +1,20 @@
 # Pratyusha NYC + key-metro construction / insurance contacts
 
-Dec 1, 2026 build. 802 contacts in `pratyusha_crm_2026-12-01_final_part01..26.csv` (about 32 rows each; part26 adds 10 VERIFIED normal-priority NJ directory rows). These files supersede every other CSV dated 2026-12-01 (v1-v4 parts) and the older nyc_* files.
+## Canonical import set (use this)
+`pratyusha_crm_2026-12-01_final_part01.csv` through `..._final_part26.csv`. Same header in every file. 802 rows total (32 per file, part26 has 2). Built Dec 1, 2026. Import all 26 files; no row appears twice.
 
-## Verification tiers (column `verification_tier`)
-{'VERIFIED - individual email printed by NJ state directory beside contact name': 117, 'VERIFIED - individual email printed on firm page beside name (upgraded from inferred)': 192, 'INFERRED - unverified': 493}  (normal priority: 518, low: 284)
-- VERIFIED: email is printed on a public page (NJ certified-business directory or a firm team page) and the local part matches the person's name.
-- INFERRED: email built from the pattern of a confirmed colleague at the same firm. Untested. `email_basis` states the pattern and source colleague. Do not treat as confirmed.
+## Counts
+- VERIFIED: 309 (117 from the NJ certified-business directory, 192 with the email printed on a firm page next to the name)
+- INFERRED: 493 (unverified; email built from a confirmed colleague's pattern at the same firm; `email_basis` states it)
+- Priority: 518 normal, 284 low (274 beyond 10 rows per firm, 10 with a printed office phone outside the target metros). Low rows are kept, not deleted.
+- LinkedIn URL: 284 rows, only where a web search result matched the person's name and firm. Blank means not found, never guessed.
 
-## Priority (column `priority`)
-{'normal': 508, 'low - printed office phone outside target metro': 10, 'low - firm cap (more than 10 rows from this firm)': 274}
-Rows beyond about 10 per firm, or with a printed office phone outside the target metros, are marked low priority and kept.
+## Columns
+person_id, first_name, last_name, full_name, title, organization, email, phone (published only), linkedin_url, linkedin_status, segment, city, state, verification_tier, email_basis, priority, source_url, source_note, blurb, call_script, date_added
 
-## Other columns
-person_id, names, title, organization, email, phone (published only), linkedin_url (search-matched only; blank otherwise), linkedin_status, segment, city, state, source_url, source_note, blurb, call_script, date_added.
+## Superseded files (do not import)
+- `pratyusha_crm_2026-12-01_part01..03.csv` (v1, first 109 verified rows, now in final set)
+- `pratyusha_crm_2026-12-01_v2_part01..08.csv`, `_v3_part01..02.csv`, `_v4_part01..06.csv` (earlier checkpoints; contain non-person garbage rows and no priority column)
+- `nyc_candidates_unverified.csv`, `nyc_developers_gcs.csv`, `nyc_developers_gcs_part2.csv`, `nyc_insurance_brokers_carriers_reinsurers.csv`, `conference_only_candidates.csv`: older Nov list, different schema, kept for history
 
 No outreach has been sent. Free-mail and role mailboxes are excluded.
