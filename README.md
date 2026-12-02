@@ -1,5 +1,12 @@
 # Pratyusha NYC + key-metro construction / insurance contacts
 
+## Dec 2 2026 batch (latest)
+
+- Files: `pratyusha_crm_2026-12-02_part01.csv` to `part28.csv`, 878 rows, all VERIFIED (individual email printed beside the name). None inferred.
+- Sources: 672 rows from the NJ state certified-business directory, 206 from firm pages. 633 normal priority, 245 low (south NJ office or over 10 rows per firm).
+- LinkedIn: 320 rows search-matched (name and firm in the profile headline), 558 searched with no verified match. Titles read "(not printed)" where the source gave none.
+- Dec 1 files (`pratyusha_crm_2026-12-01_final_part01..26.csv`) remain canonical for Dec 1. See `DEC2_NOTES.md`.
+
 ## Canonical import set (use this)
 `pratyusha_crm_2026-12-01_final_part01.csv` through `..._final_part26.csv`. Same header in every file. 823 rows total (32 per file, part26 has 23). Final cleanup Dec 1, 2026. Import all 26 files; no row appears twice.
 
