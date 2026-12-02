@@ -2,9 +2,8 @@
 
 ## Dec 2 2026 batch (latest)
 
-- Files: `pratyusha_crm_2026-12-02_part01.csv` to `part28.csv`, 878 rows, all VERIFIED (individual email printed beside the name). None inferred.
-- Sources: 672 rows from the NJ state certified-business directory, 206 from firm pages. 633 normal priority, 245 low (south NJ office or over 10 rows per firm).
-- LinkedIn: 320 rows search-matched (name and firm in the profile headline), 558 searched with no verified match. Titles read "(not printed)" where the source gave none.
+- Files: `pratyusha_crm_2026-12-02_part01.csv` to `part24.csv`, 764 rows, all VERIFIED (individual email printed beside the name). None inferred. Firm cap of 10 enforced; the 114 extra rows are in `pratyusha_crm_2026-12-02_overflow_1..3.csv` (not canonical).
+- NJ state rows: `source_url` is the per-record query on data.nj.gov. LinkedIn: 278 search-matched rows, others "searched, no verified match".
 - Dec 1 files (`pratyusha_crm_2026-12-01_final_part01..26.csv`) remain canonical for Dec 1. See `DEC2_NOTES.md`.
 
 ## Canonical import set (use this)
