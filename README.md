@@ -2,7 +2,7 @@
 
 ## Dec 3 2026 batch (latest)
 
-- Files: `pratyusha_crm_2026-12-03_part01.csv` to `part12.csv`, 379 rows, all VERIFIED. None inferred. Firm cap of 10 applied. 154 rows have a search-matched LinkedIn profile. See `DEC3_NOTES.md`.
+- Files: `pratyusha_crm_2026-12-03_part01.csv` to `part12.csv`, 370 rows: 328 VERIFIED, 42 labelled "ADDRESS ON FIRM SITE - name adjacency unconfirmed". None inferred. Firm cap of 10 applied. 154 rows have a search-matched LinkedIn profile. See `DEC3_NOTES.md`.
 - 71 rows are NYC contacts from the NYC SBS certified-business directory with an email printed on the firm site.
 
 ## Dec 2 2026 batch (latest)
