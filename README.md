@@ -1,5 +1,11 @@
 # Pratyusha NYC + key-metro construction / insurance contacts
 
+## Dec 4 2026 adjacent-relevance tier (separate files)
+
+- `pratyusha_crm_2026-12-04_ADJACENT_part01..05.csv`: 138 rows (architects and engineers, property managers, building services and consulting). 69 VERIFIED, 69 "ADDRESS ON FIRM SITE - name adjacency unconfirmed". Segment starts with ADJACENT. Not core construction/insurance.
+- `pratyusha_crm_2026-12-04_ADJACENT_INFERRED_part01..09.csv`: 275 rows, first-name@firm-domain guesses (about half will bounce), labelled INFERRED.
+- With the 387 core rows above, Dec 4 totals 800. See `DEC4_ADJACENT_NOTES.md`.
+
 ## Dec 4 2026 batch (latest)
 
 - `pratyusha_crm_2026-12-04_part01.csv`: 16 rows (8 VERIFIED, 8 with the address printed by the NYS DBE directory and the name read from the address; labelled).
