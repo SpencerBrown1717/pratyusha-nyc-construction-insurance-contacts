@@ -1,5 +1,11 @@
 # Pratyusha NYC + key-metro construction / insurance contacts
 
+## Dec 4 2026 batch (latest)
+
+- `pratyusha_crm_2026-12-04_part01.csv`: 16 rows (8 VERIFIED, 8 with the address printed by the NYS DBE directory and the name read from the address; labelled).
+- `pratyusha_crm_2026-12-04_INFERRED_part01..12.csv`: 371 rows, first-name@firm-domain guesses (about half will bounce), kept separate and labelled INFERRED.
+- 387 rows total, short of 800. See `DEC4_NOTES.md`.
+
 ## Dec 3 2026 batch (latest)
 
 - Files: `pratyusha_crm_2026-12-03_part01.csv` to `part12.csv`, 366 rows: 327 VERIFIED, 39 labelled "ADDRESS ON FIRM SITE - name adjacency unconfirmed". None inferred. Firm cap of 10 applied. 154 rows have a search-matched LinkedIn profile. See `DEC3_NOTES.md`.
