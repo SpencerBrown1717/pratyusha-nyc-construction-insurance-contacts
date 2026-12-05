@@ -46,3 +46,7 @@ person_id, first_name, last_name, full_name, title, organization, email, phone (
 - `nyc_candidates_unverified.csv`, `nyc_developers_gcs.csv`, `nyc_developers_gcs_part2.csv`, `nyc_insurance_brokers_carriers_reinsurers.csv`, `conference_only_candidates.csv` (older Nov list, different schema)
 
 Free-mail and role mailboxes are excluded. No outreach has been sent.
+
+## Dec 5 2026 (separate files)
+
+800 rows: 37 verified-tier (CORE_part01, ADJACENT_part01) and 763 inferred (INFERRED_part01..26). Inferred rows are first-name@firm-domain guesses and are kept apart. See DEC5_NOTES.md.
