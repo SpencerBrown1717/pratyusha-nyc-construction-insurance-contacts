@@ -50,3 +50,7 @@ Free-mail and role mailboxes are excluded. No outreach has been sent.
 ## Dec 5 2026 (separate files)
 
 800 rows: 37 verified-tier (CORE_part01, ADJACENT_part01) and 763 inferred (INFERRED_part01..26). Inferred rows are first-name@firm-domain guesses and are kept apart. See DEC5_NOTES.md.
+
+## Dec 6 2026 (separate files)
+
+800 rows in labelled adjacent segments: 83 verified-tier (ADJACENT_part01..03) and 717 inferred (INFERRED_part01..25). See DEC6_NOTES.md.
