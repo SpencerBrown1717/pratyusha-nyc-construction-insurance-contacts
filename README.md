@@ -54,3 +54,7 @@ Free-mail and role mailboxes are excluded. No outreach has been sent.
 ## Dec 6 2026 (separate files)
 
 800 rows in labelled adjacent segments: 83 verified-tier (ADJACENT_part01..03) and 717 inferred (INFERRED_part01..25). See DEC6_NOTES.md.
+
+## Dec 7 2026 (separate files)
+
+497 rows in labelled adjacent segments: 44 verified-tier (ADJACENT_part01..02) and 453 inferred (INFERRED_part01..16). See DEC7_NOTES.md for why the count is under 800.
