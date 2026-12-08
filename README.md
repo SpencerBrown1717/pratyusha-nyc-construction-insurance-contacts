@@ -58,3 +58,7 @@ Free-mail and role mailboxes are excluded. No outreach has been sent.
 ## Dec 7 2026 (separate files)
 
 497 rows in labelled adjacent segments: 44 verified-tier (ADJACENT_part01..02) and 453 inferred (INFERRED_part01..16). See DEC7_NOTES.md for why the count is under 800.
+
+## Dec 8 2026 (new source)
+
+800 rows from the NYC DOB License Info open dataset: active licensee, business email printed on the city record, local part matches licensee name (DOB_MATCHED_part01..21). See DEC8_NOTES.md.
